@@ -1,3 +1,5 @@
 .vscode
 .venv
 *.pdf
+*.crt
+*.key
